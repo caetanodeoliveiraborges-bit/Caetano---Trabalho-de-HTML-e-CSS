@@ -3,4 +3,18 @@
     font-size: 50px;
     color: #2E8B57;
     font-family: 'Arial', sans-serif;
-}x
+    background-color: #F0F8FF;
+}
+.botao {
+    display: block;
+    width: 200px;
+    margin: 20px auto;
+    padding: 10px;
+    font-size: 18px;
+    color: #fff;
+    background-color: #2E8B57;
+    border: none;
+    border-radius: 5px;
+    text-align: right;
+    text-decoration: none;
+}
