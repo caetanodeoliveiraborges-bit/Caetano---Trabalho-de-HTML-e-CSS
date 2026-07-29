@@ -1,36 +1,93 @@
 .titulo_principal {
     text-align: center;
-    font-size: 36px;
-    color: #228B22;
 }
-.descricao {
+
+.titulo_principal img {
+    width: 100%;
+    max-width: 1500px;
+    height: auto;
+}
+
+
+.conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 50px;
+}
+
+
+.texto {
     text-align: left;
+}
+
+
+.descricao {
     font-size: 16px;
     color: #000000;
     font-family: Arial, sans-serif;
     font-weight: bold;
 
-    position: relative;
-    top: 2px;
-
     display: inline-block;
 
     background-color: #b3b0b0;
-    padding: 10px 25px;
+
+    padding: 15px 25px;
 
     border-radius: 15px;
 
-    margin-top: 30px;
-    margin-left: 20px;
+    max-width: 500px;
+}
+
+
+#iniciais_imagem {
+    width: 400px;
+    height: auto;
+
+    margin-right: 80px;
+}
+
+
+button {
+    cursor: pointer;
 }
 
 
 #botao_treecko {
     background-color: #228B22;
     color: white;
+
     padding: 10px 20px;
+
     border: none;
     border-radius: 5px;
-    cursor: pointer;
+
+    font-size: 16px;
+}
+
+
+#botao_torchic {
+    background-color: #FF6600;
+    color: white;
+
+    padding: 10px 20px;
+
+    border: none;
+    border-radius: 5px;
+
+    font-size: 16px;
+}
+
+
+#botao_mudkip {
+    background-color: #1E90FF;
+    color: white;
+
+    padding: 10px 20px;
+
+    border: none;
+    border-radius: 5px;
+
     font-size: 16px;
 }
