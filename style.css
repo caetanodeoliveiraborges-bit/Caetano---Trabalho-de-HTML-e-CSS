@@ -1,85 +1,159 @@
-.titulo_principal {
-    text-align: center;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-.titulo_principal img {
-    width: 1500px;
-    height: 400px;
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f2f2f2;
+    color:#333;
 }
 
-.conteudo {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px;
+/* ID */
+#topo{
+    background:#2e8b57;
+    color:white;
+    text-align:center;
+    padding:30px;
 }
 
-.descricao_area {
-    text-align: left;
+#topo h1{
+    font-size:42px;
 }
 
-.descricao {
-    text-align: left;
-    font-size: 16px;
-    color: #000000;
-    font-family: Arial, sans-serif;
-    font-weight: bold;
-    display: inline-block;
-    background-color: #b3b0b0;
-    padding: 10px 25px;
-    border-radius: 15px;
-    margin-top: 5px;
-    margin-left: 20px;
-    max-width: 500px;
+nav{
+    background:#1d5d38;
 }
 
-#iniciais_imagem {
-
-    width: 400px;
-    height: auto;
-    margin-right: 80px;
-
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
 }
 
-#botao_treecko {
-
-    background-color: #228B22;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 16px;
-
+nav li{
+    margin:15px;
 }
 
-#botao_torchic {
-
-    background-color: #FF6600;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 16px;
-
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
 }
 
-#botao_mudkip {
-
-    background-color: #1E90FF;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 16px;
-
+nav a:hover{
+    color:gold;
 }
 
-a {
+main{
+    width:90%;
+    margin:auto;
+    padding:30px;
+}
 
-    color: white;
-    text-decoration: none;
+.apresentacao{
+    text-align:center;
+    margin-bottom:40px;
+}
 
+.apresentacao img{
+    width:350px;
+    margin-top:20px;
+}
+
+.cards{
+    display:flex;
+    justify-content:space-around;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+/* Classe */
+.card{
+    background:white;
+    width:300px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    text-align:center;
+}
+
+.card img{
+    width:180px;
+    margin:15px 0;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.botao{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    background:#2e8b57;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.botao:hover{
+    background:#236b44;
+}
+
+.fogo{
+    background:#e74c3c;
+}
+
+.fogo:hover{
+    background:#c0392b;
+}
+
+.agua{
+    background:#3498db;
+}
+
+.agua:hover{
+    background:#2980b9;
+}
+
+.pokemon{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.pokemon img{
+    width:250px;
+    display:block;
+    margin:20px auto;
+}
+
+.pokemon table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+.pokemon th,
+.pokemon td{
+    border:1px solid #ccc;
+    padding:12px;
+}
+
+.pokemon th{
+    background:#2e8b57;
+    color:white;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
 }
